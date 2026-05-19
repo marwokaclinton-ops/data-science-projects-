@@ -59,15 +59,7 @@ The dataset contains the following fields:
 - Remaining Stock Analysis
 - Transport Cost Comparison
 
-### Interactive Features
-- Date slicers
-- School filters
-- Subcounty filters
-- Coordinator filters
-
----
-
-## Data Cleaning Process
+--#Data Cleaning Process
 
 The following data cleaning steps were performed:
 
